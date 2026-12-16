@@ -25,7 +25,7 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <podcast:locked>yes</podcast:locked>
-    <lastBuildDate>Sat, 12 Dec 2026 06:00:00 +0100</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 06:00:00 +0100</lastBuildDate>
     <item>
       <title>Wie viel KI-Governance braucht es zum Loslegen?</title>
       <itunes:title>Wie viel KI-Governance braucht es zum Loslegen?</itunes:title>
@@ -34,7 +34,7 @@
       <itunes:episodeType>full</itunes:episodeType>
       <guid isPermaLink="false">https://podcast.stefanthomann.me/audio/folge-001.mp3</guid>
       <link>https://podcast.stefanthomann.me/audio/folge-001.mp3</link>
-      <pubDate>Sat, 12 Dec 2026 06:00:00 +0100</pubDate>
+      <pubDate>Wed, 16 Dec 2026 06:00:00 +0100</pubDate>
       <description>Zum Artikel auf LinkedIn: https://www.linkedin.com/pulse/wie-viel-governance-braucht-es-um-mit-ai-loszulegen-stefan-thomann-0dxje/
 Wie viel Governance braucht es, um mit KI zu starten, ohne dass sie uns ausbremst?
 Erstens: Ein funktionierendes ALM deckt einen grossen Teil der KI-Governance schon ab.
@@ -76,7 +76,6 @@ Integration entscheidet darüber, ob Systeme zusammenarbeiten oder isoliert blei
       <enclosure url="https://podcast.stefanthomann.me/audio/alt-01.mp3" length="20738446" type="audio/mpeg"/>
       <itunes:duration>00:10:48</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
-      <podcast:txt purpose="ai">Gesprochen von Stefans eigener KI-Stimme, die Ansagen von einer zweiten KI-Stimme, jede Folge von ihm freigegeben (Human in the Loop).</podcast:txt>
     </item>
   </channel>
 </rss>
