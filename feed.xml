@@ -8,6 +8,7 @@
     <title>ALM Talk: Application Lifecycle Management &amp; AI</title>
     <link>https://stefanthomann.me</link>
     <atom:link href="https://podcast.stefanthomann.me/feed.xml" rel="self" type="application/rss+xml"/>
+    <itunes:new-feed-url>https://podcast.stefanthomann.me/feed.xml</itunes:new-feed-url>
     <language>de-ch</language>
     <description>Stefan Thomann über Application Lifecycle Management und AI, mit Blick auf die SAP-Welt. Wo Agenten und KI-Funktionen in der Toolchain ankommen, was sie im Projekt und im Betrieb ändern, was offen bleibt. Cloud ALM, Solution Manager, Signavio, LeanIX und die Governance dazwischen. Bis acht Minuten pro Folge, nach dem Motto: calm simplicity in complex times. Jede Folge beruht auf einem Artikel von Stefan auf LinkedIn, gesprochen von seiner eigenen KI-Stimme.</description>
     <itunes:subtitle>ALM und AI in acht Minuten.</itunes:subtitle>
